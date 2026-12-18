@@ -1,11 +1,23 @@
 
+# API keys and secrets
 .env
+.env.*
+!.env.example
 .streamlit/secrets.toml
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Virtual environments
 .venv/
 venv/
+
+# Uploaded files and private data
 data/*
 !data/.gitkeep
+uploads/
+
+# OS files
 .DS_Store
-.streamlit/secrets.toml
+Thumbs.db
